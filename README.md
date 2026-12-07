@@ -6,4 +6,4 @@
 
 
 
-<img width="516" height="516" alt="claude-certified-developer-foundations" src="https://github.com/user-attachments/assets/806c0dbc-28ca-4cdd-87d6-2b95929ade23" />
+<img width="116" height="116" alt="claude-certified-developer-foundations" src="https://github.com/user-attachments/assets/806c0dbc-28ca-4cdd-87d6-2b95929ade23" />
